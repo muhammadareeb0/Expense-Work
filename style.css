@@ -1,0 +1,86 @@
+
+
+h1{
+    background-color: darkcyan;
+    text-align: center;
+    border-radius: 10px;
+    transition-timing-function: ease-in-out 3s;
+    padding: 10px;
+    color: white;
+
+}
+h1:hover{
+    background-color: teal;
+    color: black;
+}
+
+p{
+    font-size: 20px;
+    text-align: justify;
+    line-height: 1.6;
+    margin: 20px;
+}
+.summary{
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    
+}
+a{
+    color: darkcyan;
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+}
+button{
+    background-color: darkcyan;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover{
+    background-color: teal;
+    transition-timing-function: ease-out;
+}
+.container{
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+footer{
+    text-align: center;
+    padding: 10px;
+    background-color: darkcyan;
+    color: white;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+footer:hover{
+    background-color: teal;
+    color: black;
+}
+img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+img:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+nav{
+    background-color: darkcyan;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+nav a{
+    color: white;
+    margin: 0 10px;
+}
+
